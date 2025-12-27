@@ -1,0 +1,328 @@
+import { Meta } from '@storybook/blocks';
+
+<Meta title="Introduction" />
+
+# Rappi Design System
+
+Welcome to the **Rappi-inspired Design System** built with React, TypeScript, and Tailwind CSS v4.
+
+## Brand Colors
+
+The design system is built around Rappi's vibrant brand identity:
+
+<div style={{ display: 'flex', gap: '8px', marginTop: '16px', marginBottom: '24px' }}>
+  <div style={{
+    width: '60px',
+    height: '60px',
+    background: '#FF4940',
+    borderRadius: '8px',
+    display: 'flex',
+    alignItems: 'flex-end',
+    padding: '4px',
+  }}>
+    <span style={{ color: 'white', fontSize: '10px', fontWeight: 600 }}>500</span>
+  </div>
+  <div style={{
+    width: '60px',
+    height: '60px',
+    background: '#ed2a21',
+    borderRadius: '8px',
+    display: 'flex',
+    alignItems: 'flex-end',
+    padding: '4px',
+  }}>
+    <span style={{ color: 'white', fontSize: '10px', fontWeight: 600 }}>600</span>
+  </div>
+  <div style={{
+    width: '60px',
+    height: '60px',
+    background: '#c81f17',
+    borderRadius: '8px',
+    display: 'flex',
+    alignItems: 'flex-end',
+    padding: '4px',
+  }}>
+    <span style={{ color: 'white', fontSize: '10px', fontWeight: 600 }}>700</span>
+  </div>
+</div>
+
+## Semantic Colors
+
+<table style={{ width: '100%', borderCollapse: 'collapse', marginTop: '16px' }}>
+  <thead>
+    <tr style={{ borderBottom: '2px solid #e5e5e5' }}>
+      <th style={{ textAlign: 'left', padding: '12px 16px', fontWeight: 600 }}>Token</th>
+      <th style={{ textAlign: 'left', padding: '12px 16px', fontWeight: 600 }}>Color</th>
+      <th style={{ textAlign: 'left', padding: '12px 16px', fontWeight: 600 }}>Usage</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr style={{ borderBottom: '1px solid #e5e5e5' }}>
+      <td style={{ padding: '12px 16px' }}><code>brand</code></td>
+      <td style={{ padding: '12px 16px' }}>
+        <span style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
+          <span style={{ width: '16px', height: '16px', background: '#FF4940', borderRadius: '4px', display: 'inline-block' }}></span>
+          <code>#FF4940</code>
+        </span>
+      </td>
+      <td style={{ padding: '12px 16px' }}>Primary actions, brand elements</td>
+    </tr>
+    <tr style={{ borderBottom: '1px solid #e5e5e5' }}>
+      <td style={{ padding: '12px 16px' }}><code>positive</code></td>
+      <td style={{ padding: '12px 16px' }}>
+        <span style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
+          <span style={{ width: '16px', height: '16px', background: '#22c55e', borderRadius: '4px', display: 'inline-block' }}></span>
+          <code>#22c55e</code>
+        </span>
+      </td>
+      <td style={{ padding: '12px 16px' }}>Success states, confirmations</td>
+    </tr>
+    <tr style={{ borderBottom: '1px solid #e5e5e5' }}>
+      <td style={{ padding: '12px 16px' }}><code>negative</code></td>
+      <td style={{ padding: '12px 16px' }}>
+        <span style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
+          <span style={{ width: '16px', height: '16px', background: '#ef4444', borderRadius: '4px', display: 'inline-block' }}></span>
+          <code>#ef4444</code>
+        </span>
+      </td>
+      <td style={{ padding: '12px 16px' }}>Error states, destructive actions</td>
+    </tr>
+    <tr style={{ borderBottom: '1px solid #e5e5e5' }}>
+      <td style={{ padding: '12px 16px' }}><code>warning</code></td>
+      <td style={{ padding: '12px 16px' }}>
+        <span style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
+          <span style={{ width: '16px', height: '16px', background: '#f59e0b', borderRadius: '4px', display: 'inline-block' }}></span>
+          <code>#f59e0b</code>
+        </span>
+      </td>
+      <td style={{ padding: '12px 16px' }}>Warning states, cautions</td>
+    </tr>
+    <tr>
+      <td style={{ padding: '12px 16px' }}><code>neutral</code></td>
+      <td style={{ padding: '12px 16px' }}>
+        <span style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
+          <span style={{ width: '16px', height: '16px', background: '#737373', borderRadius: '4px', display: 'inline-block' }}></span>
+          <code>#737373</code>
+        </span>
+      </td>
+      <td style={{ padding: '12px 16px' }}>Neutral text, borders, backgrounds</td>
+    </tr>
+  </tbody>
+</table>
+
+## Components
+
+### General
+
+<table style={{ width: '100%', borderCollapse: 'collapse', marginTop: '16px', marginBottom: '24px' }}>
+  <thead>
+    <tr style={{ borderBottom: '2px solid #e5e5e5' }}>
+      <th style={{ textAlign: 'left', padding: '12px 16px', fontWeight: 600 }}>Component</th>
+      <th style={{ textAlign: 'left', padding: '12px 16px', fontWeight: 600 }}>Description</th>
+      <th style={{ textAlign: 'left', padding: '12px 16px', fontWeight: 600 }}>Variants</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr style={{ borderBottom: '1px solid #e5e5e5' }}>
+      <td style={{ padding: '12px 16px', fontWeight: 500 }}>Button</td>
+      <td style={{ padding: '12px 16px' }}>Versatile button with loading states and icons</td>
+      <td style={{ padding: '12px 16px' }}><code>primary</code>, <code>secondary</code>, <code>outline</code>, <code>ghost</code></td>
+    </tr>
+    <tr style={{ borderBottom: '1px solid #e5e5e5' }}>
+      <td style={{ padding: '12px 16px', fontWeight: 500 }}>Card</td>
+      <td style={{ padding: '12px 16px' }}>Flexible container with Header, Body, Footer, Image</td>
+      <td style={{ padding: '12px 16px' }}><code>elevated</code>, <code>outlined</code>, <code>filled</code></td>
+    </tr>
+    <tr style={{ borderBottom: '1px solid #e5e5e5' }}>
+      <td style={{ padding: '12px 16px', fontWeight: 500 }}>Badge</td>
+      <td style={{ padding: '12px 16px' }}>Status indicators and tags</td>
+      <td style={{ padding: '12px 16px' }}><code>solid</code>, <code>subtle</code>, <code>outline</code></td>
+    </tr>
+    <tr style={{ borderBottom: '1px solid #e5e5e5' }}>
+      <td style={{ padding: '12px 16px', fontWeight: 500 }}>Text</td>
+      <td style={{ padding: '12px 16px' }}>Typography component for consistent text styling</td>
+      <td style={{ padding: '12px 16px' }}><code>h1-h6</code>, <code>body</code>, <code>caption</code>, <code>label</code></td>
+    </tr>
+    <tr>
+      <td style={{ padding: '12px 16px', fontWeight: 500 }}>Alert</td>
+      <td style={{ padding: '12px 16px' }}>Contextual feedback messages</td>
+      <td style={{ padding: '12px 16px' }}><code>info</code>, <code>success</code>, <code>warning</code>, <code>error</code></td>
+    </tr>
+  </tbody>
+</table>
+
+### Form Components
+
+<table style={{ width: '100%', borderCollapse: 'collapse', marginTop: '16px', marginBottom: '24px' }}>
+  <thead>
+    <tr style={{ borderBottom: '2px solid #e5e5e5' }}>
+      <th style={{ textAlign: 'left', padding: '12px 16px', fontWeight: 600 }}>Component</th>
+      <th style={{ textAlign: 'left', padding: '12px 16px', fontWeight: 600 }}>Description</th>
+      <th style={{ textAlign: 'left', padding: '12px 16px', fontWeight: 600 }}>Features</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr style={{ borderBottom: '1px solid #e5e5e5' }}>
+      <td style={{ padding: '12px 16px', fontWeight: 500 }}>Input</td>
+      <td style={{ padding: '12px 16px' }}>Text input with labels and validation</td>
+      <td style={{ padding: '12px 16px' }}>Labels, helper text, error states, icons</td>
+    </tr>
+    <tr style={{ borderBottom: '1px solid #e5e5e5' }}>
+      <td style={{ padding: '12px 16px', fontWeight: 500 }}>Textarea</td>
+      <td style={{ padding: '12px 16px' }}>Multi-line text input</td>
+      <td style={{ padding: '12px 16px' }}>Auto-resize, character count, validation</td>
+    </tr>
+    <tr style={{ borderBottom: '1px solid #e5e5e5' }}>
+      <td style={{ padding: '12px 16px', fontWeight: 500 }}>Select</td>
+      <td style={{ padding: '12px 16px' }}>Dropdown selection with search</td>
+      <td style={{ padding: '12px 16px' }}>Searchable, custom options, validation</td>
+    </tr>
+    <tr style={{ borderBottom: '1px solid #e5e5e5' }}>
+      <td style={{ padding: '12px 16px', fontWeight: 500 }}>Checkbox</td>
+      <td style={{ padding: '12px 16px' }}>Checkbox for boolean selection</td>
+      <td style={{ padding: '12px 16px' }}>Indeterminate state, labels, descriptions</td>
+    </tr>
+    <tr style={{ borderBottom: '1px solid #e5e5e5' }}>
+      <td style={{ padding: '12px 16px', fontWeight: 500 }}>Radio</td>
+      <td style={{ padding: '12px 16px' }}>Radio buttons for single selection</td>
+      <td style={{ padding: '12px 16px' }}>RadioGroup, horizontal/vertical layout</td>
+    </tr>
+    <tr style={{ borderBottom: '1px solid #e5e5e5' }}>
+      <td style={{ padding: '12px 16px', fontWeight: 500 }}>Switch</td>
+      <td style={{ padding: '12px 16px' }}>Toggle switch for on/off states</td>
+      <td style={{ padding: '12px 16px' }}>Labels, descriptions, sizes</td>
+    </tr>
+    <tr>
+      <td style={{ padding: '12px 16px', fontWeight: 500 }}>QuantitySelector</td>
+      <td style={{ padding: '12px 16px' }}>Numeric input with increment/decrement</td>
+      <td style={{ padding: '12px 16px' }}>Min/max limits, step values</td>
+    </tr>
+  </tbody>
+</table>
+
+### Overlay & Navigation
+
+<table style={{ width: '100%', borderCollapse: 'collapse', marginTop: '16px', marginBottom: '24px' }}>
+  <thead>
+    <tr style={{ borderBottom: '2px solid #e5e5e5' }}>
+      <th style={{ textAlign: 'left', padding: '12px 16px', fontWeight: 600 }}>Component</th>
+      <th style={{ textAlign: 'left', padding: '12px 16px', fontWeight: 600 }}>Description</th>
+      <th style={{ textAlign: 'left', padding: '12px 16px', fontWeight: 600 }}>Features</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr style={{ borderBottom: '1px solid #e5e5e5' }}>
+      <td style={{ padding: '12px 16px', fontWeight: 500 }}>Modal</td>
+      <td style={{ padding: '12px 16px' }}>Dialog overlay with focus trap</td>
+      <td style={{ padding: '12px 16px' }}>Header/Body/Footer, sizes, animations, accessibility</td>
+    </tr>
+    <tr>
+      <td style={{ padding: '12px 16px', fontWeight: 500 }}>Tabs</td>
+      <td style={{ padding: '12px 16px' }}>Tabbed navigation interface</td>
+      <td style={{ padding: '12px 16px' }}>Controlled/uncontrolled, variants, icons</td>
+    </tr>
+  </tbody>
+</table>
+
+## Installation
+
+```bash
+pnpm add @rappi-ds/ui
+```
+
+## Usage
+
+```tsx
+import { Button, Card, Modal, Input } from '@rappi-ds/ui';
+import '@rappi-ds/ui/styles.css';
+
+function App() {
+  const [isOpen, setIsOpen] = useState(false);
+
+  return (
+    <>
+      <Card variant="elevated">
+        <Card.Body>
+          <h2>Welcome</h2>
+          <Button onClick={() => setIsOpen(true)}>
+            Open Modal
+          </Button>
+        </Card.Body>
+      </Card>
+
+      <Modal isOpen={isOpen} onClose={() => setIsOpen(false)}>
+        <Modal.Header>Welcome</Modal.Header>
+        <Modal.Body>
+          <Input label="Email" placeholder="Enter your email" />
+        </Modal.Body>
+        <Modal.Footer>
+          <Button variant="ghost" onClick={() => setIsOpen(false)}>
+            Cancel
+          </Button>
+          <Button>Submit</Button>
+        </Modal.Footer>
+      </Modal>
+    </>
+  );
+}
+```
+
+## Component Count
+
+<div style={{
+  display: 'grid',
+  gridTemplateColumns: 'repeat(4, 1fr)',
+  gap: '16px',
+  marginTop: '16px',
+  marginBottom: '24px'
+}}>
+  <div style={{
+    background: 'linear-gradient(135deg, #FF4940 0%, #ed2a21 100%)',
+    borderRadius: '12px',
+    padding: '20px',
+    color: 'white',
+    textAlign: 'center'
+  }}>
+    <div style={{ fontSize: '32px', fontWeight: 700 }}>14</div>
+    <div style={{ fontSize: '14px', opacity: 0.9 }}>Components</div>
+  </div>
+  <div style={{
+    background: 'linear-gradient(135deg, #22c55e 0%, #16a34a 100%)',
+    borderRadius: '12px',
+    padding: '20px',
+    color: 'white',
+    textAlign: 'center'
+  }}>
+    <div style={{ fontSize: '32px', fontWeight: 700 }}>104</div>
+    <div style={{ fontSize: '14px', opacity: 0.9 }}>Tests</div>
+  </div>
+  <div style={{
+    background: 'linear-gradient(135deg, #3b82f6 0%, #2563eb 100%)',
+    borderRadius: '12px',
+    padding: '20px',
+    color: 'white',
+    textAlign: 'center'
+  }}>
+    <div style={{ fontSize: '32px', fontWeight: 700 }}>5</div>
+    <div style={{ fontSize: '14px', opacity: 0.9 }}>Semantic Colors</div>
+  </div>
+  <div style={{
+    background: 'linear-gradient(135deg, #8b5cf6 0%, #7c3aed 100%)',
+    borderRadius: '12px',
+    padding: '20px',
+    color: 'white',
+    textAlign: 'center'
+  }}>
+    <div style={{ fontSize: '32px', fontWeight: 700 }}>3</div>
+    <div style={{ fontSize: '14px', opacity: 0.9 }}>Sizes</div>
+  </div>
+</div>
+
+## Tech Stack
+
+- **React 18** - UI library
+- **TypeScript** - Type safety
+- **Tailwind CSS v4** - Styling with `@theme` directive
+- **Turborepo** - Monorepo management
+- **Storybook 8** - Component documentation
+- **Vitest** - Unit testing
